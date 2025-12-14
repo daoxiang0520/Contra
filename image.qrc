@@ -1,0 +1,18 @@
+<RCC>
+    <qresource prefix="/">
+        <file>image/stage/spike.png</file>
+        <file>image/stage/bigtree.bmp</file>
+        <file>image/stage/grass.gif</file>
+        <file>image/stage/grassOfTree.bmp</file>
+        <file>image/stage/mountain1.bmp</file>
+        <file>image/stage/mountain2.bmp</file>
+        <file>image/stage/simple_star.gif</file>
+        <file>image/stage/stone.gif</file>
+        <file>image/stage/tree1.gif</file>
+        <file>image/stage/tree2.gif</file>
+        <file>image/stage/tree3.gif</file>
+        <file>image/stage/trunk.bmp</file>
+        <file>image/stage/water.gif</file>
+        <file>image/stage/waves.bmp</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,32 @@
+<RCC>
+    <qresource prefix="/game_res">
+        <file>images/player_right.png</file>
+        <file>images/player_left.png</file>
+        <file>images/enemy.png</file>
+        <file>images/enemy_death.png</file>
+        <file>images/001.png</file>
+        <file>images/002.png</file>
+        <file>images/003.png</file>
+        <file>images/004.png</file>
+        <file>images/005.png</file>
+        <file>images/006.png</file>
+        <file>images/007.png</file>
+        <file>images/008.png</file>
+        <file>images/009.png</file>
+        <file>images/010.png</file>
+        <file>images/011.png</file>
+        <file>images/012.png</file>
+        <file>images/101.png</file>
+        <file>images/102.png</file>
+        <file>images/103.png</file>
+        <file>images/104.png</file>
+        <file>images/105.png</file>
+        <file>images/106.png</file>
+        <file>images/107.png</file>
+        <file>images/108.png</file>
+        <file>images/109.png</file>
+        <file>images/110.png</file>
+        <file>images/111.png</file>
+        <file>images/112.png</file>
+    </qresource>
+</RCC>
